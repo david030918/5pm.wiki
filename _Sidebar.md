@@ -1,3 +1,5 @@
+### [Introduction](https://github.com/david030918/5pm/wiki/Introduction#welcome-to-5pm-user-documentation)
+
 ### [Dashboard](https://github.com/david030918/5pm/wiki/Dashboard#dashboard)
 **Tutorial Video (coming soon)**
 
