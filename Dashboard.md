@@ -27,8 +27,8 @@ This dollar figure represents the current period write on amount. Write on occur
 ![wip cards](https://i.imgur.com/XXqPkme.png)
 ### Weekly Timesheet by Group 
 By default, the dashboard will display stats relevant to the current week. Using the drop down menu on the top left corner of the page, user and week can be selected. 
-1. Double clicking on the bar graph will trigger the [Detailed Weekly WIP] card to display details of the selected day. 
-2. Clicking [Clear Filter] will reset all filters and return all display data to current week, you can also remove individual tags to remove single filters as they appear next to the week selection drop down (see image below) 
+1. Double clicking on the bar graph will trigger the **[Detailed Weekly WIP]** card to display details of the selected day. 
+2. Clicking **[Clear Filter]** will reset all filters and return all display data to current week, you can also remove individual tags to remove single filters as they appear next to the week selection drop down (see image below) 
 3. Hovering over the bar graph will bring up a popover showing hours used by group of hovered day
 4. Clicking on the Group name tiles up top will hide the group from displaying on bar graph
 ![dashboard use](https://i.imgur.com/dbZMrxI.png)
@@ -56,10 +56,10 @@ This card displays the current active tasks of the selected employee.
 - **Request:** Request manager for additional hours for task, requested time will not be added to allocated hours until manager approval.
 
 ### Requesting more hours for task: 
-1. Find task in [Current Active Tasks] card by using the search filter on the top right side 
+1. Find task in **[Current Active Tasks]** card by using the search filter on the top right side 
 2. Click on the plus icon to bring up popover window 
 3. Type in number of hours required (decimals allowed), add reasoning for request in notes section, please make sure to write clearly so that manager can easily understand and approve
-4. The number shown in the box next to the plus symbol is the current requested hour, once approved, the hour will automatically be added to the [Allocate] column. 
+4. The number shown in the box next to the plus symbol is the current requested hour, once approved, the hour will automatically be added to the **[Allocate]** column. 
 
 ***
 
