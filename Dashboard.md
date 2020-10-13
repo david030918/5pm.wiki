@@ -66,6 +66,10 @@ This card displays the current active tasks of the selected employee.
 ### Temporary Timesheet & Timesheet
 This card is for the use of timesheet and temporary timesheets. Temporary timesheet is for employee's own noting purposes and will not be taken into any reporting calculations. 
 
+To add a new timesheet/temporary timesheet, start by clicking on the plus icon on the top right hand side of the card, fill in relevant info and click the blue edit icon again to save. 
+
+To switch between temporary timesheet and timesheet, click on the blue button on the top right corner of card. 
+
 **Temporary Timesheet**
 - **Park:** This is a note section for employee to write down whether this timesheet is for job/task/client etc. 
 - **Date:** Date this timesheet is intended for
