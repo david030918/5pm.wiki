@@ -28,9 +28,10 @@ This dollar figure represents the current period write on amount. Write on occur
 ### Weekly Timesheet by Group 
 By default, the dashboard will display stats relevant to the current week. Using the drop down menu on the top left corner of the page, user and week can be selected. 
 1. Double clicking on the bar graph will trigger the [Detailed Weekly WIP] card to display details of the selected day. 
-2. Clicking [Clear Filter] will reset all filters and return all display data to current week 
+2. Clicking [Clear Filter] will reset all filters and return all display data to current week, you can also remove individual tags to remove single filters as they appear next to the week selection drop down (see image below) 
 3. Hovering over the bar graph will bring up a popover showing hours used by group of hovered day
 4. Clicking on the Group name tiles up top will hide the group from displaying on bar graph
+![dashboard use](https://i.imgur.com/dbZMrxI.png)
 
 ***
 
