@@ -1,4 +1,4 @@
-### [Dashboard](https://github.com/david030918/leader/wiki/Dashboard#dashboard)
+### [Dashboard](https://github.com/david030918/5pm/wiki/Dashboard#dashboard)
 **Tutorial Video**
 
 [Stats Overview](https://github.com/david030918/5pm/wiki/Dashboard#stats-overview)
