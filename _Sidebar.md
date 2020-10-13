@@ -14,3 +14,7 @@
 [Request More Task Hours](https://github.com/david030918/5pm/wiki/Dashboard#requesting-more-hours-for-task)
 
 [Timesheet](https://github.com/david030918/5pm/wiki/Dashboard#temporary-timesheet--timesheet)
+
+[FAQ](https://github.com/david030918/5pm/wiki/FAQ#how-do-i-request-more-time-for-my-task)
+
+[How do I request more time for my task?](https://github.com/david030918/5pm/wiki/FAQ#how-do-i-request-more-time-for-my-task)
