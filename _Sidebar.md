@@ -1,5 +1,5 @@
 ### [Dashboard](https://github.com/david030918/5pm/wiki/Dashboard#dashboard)
-**Tutorial Video**
+**Tutorial Video (coming soon) **
 
 [Stats Overview](https://github.com/david030918/5pm/wiki/Dashboard#stats-overview)
 
